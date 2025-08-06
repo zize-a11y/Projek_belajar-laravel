@@ -1,0 +1,31 @@
+body {
+    background-color: #2c2c2c;
+    color: #f8f9fa;
+    font-family: "Segoe UI", sans-serif;
+}
+.card {
+    background-color: rgba(30, 30, 30, 0.9);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    border-radius: 12px;
+}
+.btn-primary {
+    background-color: #3a8ee6;
+    box-shadow: 0 4px 8px rgba(58, 142, 230, 0.5);
+    color: #fff;
+}
+
+.btn-success {
+    background-color: #7BB6B3;
+    color: #1a1a1a;
+    box-shadow: 0 4px 8px #C8EBE3;
+}
+
+.card-header {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    font-size: 1.1rem;
+}
+
+.card-header strong {
+    color: #ffffff;
+}
